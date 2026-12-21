@@ -1,0 +1,6 @@
+{
+  "name": "KarbonLog Multi-Agent dMRV Studio",
+  "description": "Ruang kerja Digital MRV berbasis chatbox multi-agen AI untuk pencatatan operasional, kalkulasi emisi GRK (tCO2e), audit kesiapan LVV, dan penyusunan Laporan Pemantauan SRN PPI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
